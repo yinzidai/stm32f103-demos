@@ -1,0 +1,14 @@
+# build output
+build/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+
+# backups / editor / OS
+.vscode.bak-*/
+Thumbs.db
+Desktop.ini
