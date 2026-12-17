@@ -23,10 +23,13 @@
 /*                                 VARIABLES                                  */
 /*============================================================================*/
 /* ---- ADC, unit: millivolt ---- */
-uint16_t Rte_u16_adc_in0_mv = 0U;
-uint16_t Rte_u16_adc_in1_mv = 0U;
-uint16_t Rte_u16_adc_in2_mv = 0U;
-uint16_t Rte_u16_adc_in3_mv = 0U;
+uint16_t Rte_u16_adc_PA0_mv = 0U;
+uint16_t Rte_u16_adc_PA1_mv = 0U;
+uint16_t Rte_u16_adc_PA2_mv = 0U;
+uint16_t Rte_u16_adc_PA3_mv = 0U;
+
+/* ---- Digital outputs, true: on ---- */
+bool Rte_bl_dio_PC13 = false;
 
 /*============================================================================*/
 /*                              LOCAL PROTOTYPES                              */

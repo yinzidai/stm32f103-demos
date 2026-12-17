@@ -10,8 +10,10 @@
 /*============================================================================*/
 /*                                  INCLUDES                                  */
 /*============================================================================*/
+#include "main.h"
 #include "rte.h"
 #include "rte_adc.h"
+#include "rte_dio.h"
 
 /*============================================================================*/
 /*                                  DEFINES                                   */
@@ -66,6 +68,7 @@ void Rte_Init(void)
   uint32_t now;
   uint32_t i;
 
+  Rte_Dio_Init();
   Rte_Adc_Init();
 
   now = Rte_GetTick();
@@ -102,6 +105,7 @@ void Rte_MainFunction(void)
 void Rte_Task_10ms(void)
 {
   coret.cnt_10ms++;
+  Rte_Dio_Task_10ms();
   Rte_Adc_Task_10ms();
 }
 

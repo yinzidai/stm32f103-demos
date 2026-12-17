@@ -50,10 +50,10 @@ void Rte_Adc_Init(void)
  */
 void Rte_Adc_Task_10ms(void)
 {
-  Rte_u16_adc_in0_mv = Rte_Adc_Convert(BSP_ADC_CH_IN0);
-  Rte_u16_adc_in1_mv = Rte_Adc_Convert(BSP_ADC_CH_IN1);
-  Rte_u16_adc_in2_mv = Rte_Adc_Convert(BSP_ADC_CH_IN2);
-  Rte_u16_adc_in3_mv = Rte_Adc_Convert(BSP_ADC_CH_IN3);
+  Rte_u16_adc_PA0_mv = Rte_Adc_Convert(BSP_ADC_CH_IN0);
+  Rte_u16_adc_PA1_mv = Rte_Adc_Convert(BSP_ADC_CH_IN1);
+  Rte_u16_adc_PA2_mv = Rte_Adc_Convert(BSP_ADC_CH_IN2);
+  Rte_u16_adc_PA3_mv = Rte_Adc_Convert(BSP_ADC_CH_IN3);
 
   bsp_adc_start();
 }

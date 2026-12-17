@@ -42,24 +42,10 @@ extern "C" {
 /* Exported constants --------------------------------------------------------*/
 /* USER CODE BEGIN EC */
 
-/* Common function return codes */
-#ifndef E_OK
-#define E_OK            0U
-#endif
-#ifndef E_NOT_OK
-#define E_NOT_OK        1U
-#endif
-
 /* USER CODE END EC */
 
 /* Exported macro ------------------------------------------------------------*/
 /* USER CODE BEGIN EM */
-#ifndef E_OK
-#define E_OK        0U
-#endif
-#ifndef E_NOT_OK
-#define E_NOT_OK    1U
-#endif
 
 /* USER CODE END EM */
 
