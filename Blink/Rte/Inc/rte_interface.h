@@ -8,6 +8,7 @@
               bl  : bool      e.g. Rte_bl_dio_PC13
               u8  : uint8     e.g. Rte_u8_dio_PB0
               u16 : uint16    e.g. Rte_u16_adc_PA1_mv
+              i16 : int16     e.g. Rte_i16_pwm_PA8_deg10
               sg  : float32   e.g. Rte_sg_adc_PA1_v
 
             The pin is part of the name until the board wiring is frozen. Once
@@ -18,8 +19,9 @@
             float costs a call into the soft-float library.
 
             Direction: the ADC style signals are written by the RTE module and
-            only read by the application. The DIO signals go the other way, the
-            application writes them and the RTE module copies them to the pins.
+            only read by the application. The DIO and PWM signals go the other
+            way, the application writes them and the RTE module copies them to
+            the pins.
 ==============================================================================*/
 
 #ifndef __RTE_INTERFACE_H__
@@ -53,6 +55,13 @@ extern uint16_t Rte_u16_adc_PA3_mv;    /* ADC1_IN3 */
 
 /* ---- Digital outputs, true: on ---- */
 extern bool Rte_bl_dio_PC13;           /* on board LED */
+
+/* ---- PWM outputs, duty cycle unit: per mille ---- */
+extern uint16_t Rte_u16_pwm_PB0_permille;   /* motor A, TIM3_CH3 */
+extern uint16_t Rte_u16_pwm_PB1_permille;   /* motor B, TIM3_CH4 */
+
+/* ---- PWM outputs, servo angle unit: 0.1 degree ---- */
+extern int16_t Rte_i16_pwm_PA8_deg10;       /* servo, 0 = middle */
 
 /*============================================================================*/
 /*                             GLOBAL PROTOTYPES                              */

@@ -31,6 +31,13 @@ uint16_t Rte_u16_adc_PA3_mv = 0U;
 /* ---- Digital outputs, true: on ---- */
 bool Rte_bl_dio_PC13 = false;
 
+/* ---- PWM outputs, duty cycle unit: per mille ---- */
+uint16_t Rte_u16_pwm_PB0_permille = 0U;
+uint16_t Rte_u16_pwm_PB1_permille = 0U;
+
+/* ---- PWM outputs, servo angle unit: 0.1 degree ---- */
+int16_t Rte_i16_pwm_PA8_deg10 = 0;
+
 /*============================================================================*/
 /*                              LOCAL PROTOTYPES                              */
 /*============================================================================*/
