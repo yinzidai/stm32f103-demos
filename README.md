@@ -10,6 +10,12 @@ Toolchain used here is **STM32CubeMX + arm-none-eabi-gcc + GNU Make**, edited in
 | --- | --- | --- |
 | [Blink](Blink/) | STM32F103C8T6 (Blue Pill) | Toggles the on-board LED on PC13 at 1 Hz |
 
+## PC tools
+
+| Tool | What it does |
+| --- | --- |
+| [tools/canbench](tools/canbench/) | Python CLI to send and watch CAN frames over a CANable in slcan mode |
+
 ## Build
 
 Requirements:
