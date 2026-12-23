@@ -8,6 +8,7 @@
               bl  : bool      e.g. Rte_bl_dio_PC13
               u8  : uint8     e.g. Rte_u8_dio_PB0
               u16 : uint16    e.g. Rte_u16_adc_PA1_mv
+              u32 : uint32    e.g. Rte_u32_can_rx_count
               i16 : int16     e.g. Rte_i16_pwm_PA8_deg10
               sg  : float32   e.g. Rte_sg_adc_PA1_v
 
@@ -62,6 +63,13 @@ extern uint16_t Rte_u16_pwm_PB1_permille;   /* motor B, TIM3_CH4 */
 
 /* ---- PWM outputs, servo angle unit: 0.1 degree ---- */
 extern int16_t Rte_i16_pwm_PA8_deg10;       /* servo, 0 = middle */
+
+/* ---- CAN, observation of the received traffic ---- */
+extern uint32_t Rte_u32_can_rx_count;       /* frames copied since reset  */
+extern uint32_t Rte_u32_can_drop_count;     /* frames lost, queue full    */
+extern uint32_t Rte_u32_can_last_id;        /* identifier of the last one */
+extern uint8_t  Rte_u8_can_last_dlc;        /* its payload length         */
+extern uint8_t  Rte_u8_can_last_data[8];    /* its payload                */
 
 /*============================================================================*/
 /*                             GLOBAL PROTOTYPES                              */

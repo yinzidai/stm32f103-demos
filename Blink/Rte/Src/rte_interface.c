@@ -38,6 +38,13 @@ uint16_t Rte_u16_pwm_PB1_permille = 0U;
 /* ---- PWM outputs, servo angle unit: 0.1 degree ---- */
 int16_t Rte_i16_pwm_PA8_deg10 = 0;
 
+/* ---- CAN, observation of the received traffic ---- */
+uint32_t Rte_u32_can_rx_count   = 0U;
+uint32_t Rte_u32_can_drop_count = 0U;
+uint32_t Rte_u32_can_last_id    = 0U;
+uint8_t  Rte_u8_can_last_dlc    = 0U;
+uint8_t  Rte_u8_can_last_data[8] = { 0U };
+
 /*============================================================================*/
 /*                              LOCAL PROTOTYPES                              */
 /*============================================================================*/
