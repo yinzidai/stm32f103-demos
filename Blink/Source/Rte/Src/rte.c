@@ -12,8 +12,8 @@
 /*============================================================================*/
 #include "main.h"
 #include "rte.h"
+#include "bsw.h"
 #include "rte_adc.h"
-#include "rte_can.h"
 #include "rte_dio.h"
 #include "rte_pwm.h"
 
@@ -73,7 +73,7 @@ void Rte_Init(void)
   Rte_Dio_Init();
   Rte_Adc_Init();
   Rte_Pwm_Init();
-  Rte_Can_Init();
+  (void)Bsw_Init();
 
   now = Rte_GetTick();
   for (i = 0U; i < RTE_TASK_NUM; i++)
@@ -112,7 +112,7 @@ void Rte_Task_10ms(void)
   Rte_Dio_Task_10ms();
   Rte_Adc_Task_10ms();
   Rte_Pwm_Task_10ms();
-  Rte_Can_Task_10ms();
+  Bsw_MainFunction(Rte_GetTick());
 }
 
 /*============================================================================*/

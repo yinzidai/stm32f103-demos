@@ -4,9 +4,10 @@
       "name": "STM32F103",
       "includePath": [
         "${workspaceFolder}/Core/Inc",
-        "${workspaceFolder}/Common/Inc",
-        "${workspaceFolder}/Bsp/Inc",
-        "${workspaceFolder}/Rte/Inc",
+        "${workspaceFolder}/Source/Common/Inc",
+        "${workspaceFolder}/Source/Bsp/Inc",
+        "${workspaceFolder}/Source/Bsw/Inc",
+        "${workspaceFolder}/Source/Rte/Inc",
         "${workspaceFolder}/Drivers/STM32F1xx_HAL_Driver/Inc",
         "${workspaceFolder}/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy",
         "${workspaceFolder}/Drivers/CMSIS/Device/ST/STM32F1xx/Include",

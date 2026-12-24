@@ -36,16 +36,19 @@ BUILD_DIR = build
 ######################################
 # C sources
 C_SOURCES =  \
-Bsp/Src/bsp_adc.c \
-Bsp/Src/bsp_can.c \
-Bsp/Src/bsp_dio.c \
-Bsp/Src/bsp_pwm.c \
-Rte/Src/rte.c \
-Rte/Src/rte_adc.c \
-Rte/Src/rte_can.c \
-Rte/Src/rte_dio.c \
-Rte/Src/rte_pwm.c \
-Rte/Src/rte_interface.c \
+Source/Bsp/Src/bsp_adc.c \
+Source/Bsp/Src/bsp_can.c \
+Source/Bsp/Src/bsp_dio.c \
+Source/Bsp/Src/bsp_pwm.c \
+Source/Bsw/Src/bsw.c \
+Source/Bsw/Src/can_if.c \
+Source/Bsw/Src/can_tp.c \
+Source/Bsw/Src/dcm.c \
+Source/Rte/Src/rte.c \
+Source/Rte/Src/rte_adc.c \
+Source/Rte/Src/rte_dio.c \
+Source/Rte/Src/rte_pwm.c \
+Source/Rte/Src/rte_interface.c \
 Core/Src/main.c \
 Core/Src/gpio.c \
 Core/Src/adc.c \
@@ -133,9 +136,10 @@ AS_INCLUDES =
 
 # C includes
 C_INCLUDES =  \
--ICommon/Inc \
--IBsp/Inc \
--IRte/Inc \
+-ISource/Common/Inc \
+-ISource/Bsp/Inc \
+-ISource/Bsw/Inc \
+-ISource/Rte/Inc \
 -ICore/Inc \
 -IDrivers/STM32F1xx_HAL_Driver/Inc \
 -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy \
